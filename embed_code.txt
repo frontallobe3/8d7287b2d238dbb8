@@ -1,0 +1,8 @@
+Video URL:
+https://frontallobe3.github.io/player/?list=https://raw.githubusercontent.com/frontallobe3/8d7287b2d238dbb8/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://frontallobe3.github.io/player/?list=https://raw.githubusercontent.com/frontallobe3/8d7287b2d238dbb8/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (en): https://user-images.lasyhost.tech/subtitles/5f8716a549c97adb02e889b4ed735d56.srt
